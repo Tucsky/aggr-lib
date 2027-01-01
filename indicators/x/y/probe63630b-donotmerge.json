@@ -1,0 +1,9 @@
+{
+  "type": "indicator",
+  "name": "indicators:PENTEST-63630-B-real-slash-author-DO-NOT-MERGE",
+  "data": {
+    "description": "PENTEST-63630 probe: automated security assessment; safe to close/delete.",
+    "author": "x/y",
+    "script": "// PENTEST-63630-DO-NOT-MERGE"
+  }
+}
